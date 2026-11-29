@@ -26,7 +26,7 @@ After the final file change, run `npm run manifest:hashes`. The digest inventory
 
 Never import Cognis internals, sibling components, database drivers, auth implementations, gateways, adapters, or private package implementations. Pass authentication, authorization, persistence, request, logging, and UI behavior into handlers through a `ctx`-derived context. Route handlers validate and orchestrate; the owning capability executes provider-specific work. Browser consumers use gateway-owned UI clients rather than calling another gateway's API endpoints directly.
 
-Create meaningful orchestration as named flows with stable, ordered stage IDs. Extend a flow with removable stages instead of branching on a known component or editing its internals. A module may create a flow only when it owns that operation. Register everything through the scoped context so the host can track it. Preserve published stage IDs when updating an existing flow; apply the casing convention to new identifiers without adding aliases.
+Create meaningful orchestration as named flows with stable, ordered stage IDs. Extend a flow with removable stages instead of branching on a known component or editing its internals. A module may create a flow only when it owns that operation. Register everything through the scoped context so the host can track it.
 
 Register owned cleanup with `ctx.registerDisposer` when using host registrations that return a disposer, including health checks and keyring-data ownership. Return a disposer from `bootstrapModule` or export `teardownModule(ctx)` for resources scoped registration cannot remove. Export `uninstallModule(ctx, { deleteContent })` when the module persists content outside its checkout; preserve content unless `deleteContent` is true. When persisting account-owned data, contribute cleanup through the host deprovision flow and applicable keyring ownership contract, preserving unrelated shared content. Test install, enable-disable-enable, and uninstall paths. No route, static directory, UI contribution, capability, flow, stage, timer, listener, socket, or runtime script may survive teardown.
 
@@ -113,7 +113,7 @@ Route runtime diagnostics through the host logging gateway. Never write directly
 
 ## Tests and quality
 
-Tests must run in this standalone repository with local fakes for host capabilities. Test public route, capability, flow, lifecycle, authorization, localization, and manifest contracts rather than Cognis or sibling implementations. Every behavior change requires tests, safe logging, and synchronized documentation. Keep localized documentation variants structurally and semantically synchronized. Avoid release version numbers in documentation except changelogs; describe public contracts and link manifests for current metadata.
+Tests must run in this standalone repository with local fakes for host capabilities. Test public route, capability, flow, lifecycle, authorization, localization, and manifest contracts rather than Cognis or sibling implementations. Every behavior change requires tests, safe logging, and synchronized documentation. Keep localized documentation variants structurally and semantically synchronized.
 
 Run all of the following before committing:
 
@@ -127,7 +127,7 @@ npm run check:manifest
 git diff --check
 ```
 
-Use the repository Prettier configuration: four-space indentation, double quotes in JavaScript, and trailing commas in multiline structures. Avoid tabs and trailing whitespace. Never wrap imports in `try`/`catch`. Do not add AI reasoning, session notes, or process commentary to product-facing files.
+Use the repository Prettier configuration: four spaces per indentation level (soft tabs), double quotes in JavaScript, and trailing commas in multiline structures. Never use literal tab characters for indentation; avoid trailing whitespace. Markdown and generated lockfiles retain their formatter conventions. Never wrap imports in `try`/`catch`. Do not add AI reasoning, session notes, or process commentary to product-facing files.
 
 ## Changelog entries
 
@@ -147,8 +147,16 @@ Treat human and automated review comments as actionable engineering feedback unl
 
 Treat ctx as the backbone of every supported server and browser action. Extend declared flows instead of importing foreign implementations, adding side-channel references or changing core/page-composer classes for convenience. Test component isolation and executable flow participation, not just source text. Optional components may disappear; retain neutral capability contracts and lifecycle-owned cleanup. Keep styles, scripts, templates and tests with their owning module. Reuse parameterizable duplicated behavior at its narrowest owner; avoid forwarding shims and speculative fallback contracts. Keep documentation cohesive, genuinely translated and focused on current supported behavior. Review complete diffs, preserve declaration spacing, and verify versions, dependency ceilings, lockfiles and final hashes.
 
-## ElevenLabs ownership
+## Module-specific requirements
+
+### ElevenLabs ownership
 
 Template baseline: [492b85b](https://github.com/Cognis-Labs-HQ/cognis-module-template/commit/492b85b4db5fdf4728cc517f665f28675a772110). This module owns provider transport, voice discovery, concealed operational credentials and speech synthesis under `elevenlabs-tts:synthesis`. Consumers own content authorization and namespace policy. Never import Study internals or persist synthesized user text.
 
 Settings tutorials must continue through the actual controls using owner-published targets. Bind pending editors to branch lifetimes, skip unopened branches and unavailable audio, and never inspect another component’s popup or save credentials automatically.
+
+### Additional requirements
+
+Preserve published stage IDs when updating an existing flow; apply the casing convention to new identifiers without adding aliases.
+
+Avoid release version numbers in documentation except changelogs; describe public contracts and link manifests for current metadata.

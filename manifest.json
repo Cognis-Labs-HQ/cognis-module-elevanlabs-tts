@@ -2,7 +2,7 @@
     "id": "elevenlabs-tts",
     "uuid": "2b71bcdf-e29c-408b-8d12-ead6e377c82e",
     "name": "module.elevenlabs.tts.name",
-    "version": "2.1.14",
+    "version": "2.1.15",
     "class": "extension",
     "coreApiVersion": "v1",
     "capabilities": ["elevenlabs-tts:synthesis"],
@@ -65,7 +65,7 @@
     "files": [
         {
             "path": ".github/copilot-instructions.md",
-            "sha256": "2375f94314728140c6c600d48ab853909e0cd9b9ea7654dc9cb9e420f2028876"
+            "sha256": "8ede56af2637c5eb25d7bd9fd738348a02fecf6ab3c45b05eba27622997d219e"
         },
         {
             "path": ".github/documentation/README.de.md",
@@ -201,7 +201,7 @@
         },
         {
             "path": "api/tests/module-structure.test.js",
-            "sha256": "45cd21b2b31873c1831e52e3a1cfe97c5e52318bd99cb18ded73d21c9c74c83b"
+            "sha256": "41296f85eb85d87e338955bd7ba22b0117a09f6f6b0681266a8e4de67849b8e2"
         },
         {
             "path": "api/tests/packaging.test.js",
@@ -293,11 +293,11 @@
         },
         {
             "path": "package-lock.json",
-            "sha256": "a194a21f869fa14a46a7088ce3f746f9b86860461691da88e79a44b0e8d31d8a"
+            "sha256": "92e6ac07b35b0345faf61b05634d31e4cf6670d07b60360419075a33e742edb6"
         },
         {
             "path": "package.json",
-            "sha256": "476a48b0c4e54b66ad76ab6b79b8cfdf7359628ff5ebb80b2ec2cb1ab90d48bd"
+            "sha256": "eca06e419fdde96ca15be537c42e76dc3707af88764028e499fbb36082673954"
         },
         {
             "path": "routes.json",
@@ -353,7 +353,7 @@
         },
         {
             "path": "tooling/scripts/lint-readable.mjs",
-            "sha256": "fff2e006b2709345baafe18b4147c00541cd3f83d78ff113bb82032f2abcb45f"
+            "sha256": "80f7244d65958e44a5690ac68dff61c884326132d8fd8ec8abae2c4e31f11af0"
         },
         {
             "path": "ui/languages/de/strings.xml",
