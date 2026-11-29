@@ -25,3 +25,4 @@ Die Syntaxbaumprüfung erfasst JavaScript- und TypeScript-Quelltext, Werkzeuge, 
 - [d7a59c8](https://github.com/Cognis-Labs-HQ/cognis-module-elevanlabs-tts/commit/d7a59c81a82ce26cc6086d7cb56b8bd2a74508c8)
 - [0b26047](https://github.com/Cognis-Labs-HQ/cognis-module-elevanlabs-tts/commit/0b26047e65adeac6187baf24479af99916d0f3eb)
 - [66fc627](https://github.com/Cognis-Labs-HQ/cognis-module-elevanlabs-tts/commit/66fc627907840eb9a79deb8bd6d74ed856bc5ed9)
+- [b5ed6a7](https://github.com/Cognis-Labs-HQ/cognis-module-elevanlabs-tts/commit/b5ed6a7b7e21e9ee4d4b7ef7670d6fd0930918c2)
