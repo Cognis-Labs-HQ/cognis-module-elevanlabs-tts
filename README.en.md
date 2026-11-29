@@ -4,7 +4,10 @@ Generate spoken audio with a configured ElevenLabs account for authorized Cognis
 
 ## What You Can Do
 
-Administrators can discover voices, choose a default voice and listen to a test phrase before saving settings. Supported consumers can request speech after configuration.
+- Discover available voices or enter a known voice ID.
+- Test and play speech using current settings before saving.
+- Save a default voice for Cognis features that support generated pronunciation.
+- Change the default later without changing voices in existing uploaded or bundled recordings.
 
 ## Before You Start
 

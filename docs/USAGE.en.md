@@ -8,19 +8,19 @@ An administrator needs an ElevenLabs API key, an available voice and network acc
 
 ## Examples
 
-Open the module’s administrator Settings, enter the key and choose a voice. Generate and play test audio, then explicitly save the configuration and enable the module for consumers.
+1. In Administration → Modules, open ElevenLabs Settings. Configuration remains available while the module is disabled.
+2. Enter the ElevenLabs API key. Choose Discover Voices and select a default voice, or enter a known voice ID if discovery is unavailable.
+3. Enter a short test phrase and generate audio. Play the returned preview to check pronunciation and the chosen voice. Discovery and preview use the form's current values without saving them.
+4. Save the key and default voice, then enable the module. The test phrase is not retained as configuration.
+5. In a supported Cognis feature, request pronunciation. A saved default voice makes synthesis ready; that feature still determines which content may use generated speech.
 
-### Usage
+To list voices using saved administrator settings:
 
-```js
-const speech = ctx.getCapability("elevenlabs-tts:synthesis");
-const audio = await speech.synthesize(
-    { text: phrase, language, voiceId },
-    signal,
-);
+```sh
+cognisctl modules:elevenlabs-tts:voices
 ```
 
-The administrator guide starts on the ElevenLabs detail page. Clicking Settings opens a branch for the API key, default voice, voice discovery, test phrase, audio generation and optional playback. Next without opening Settings bypasses the branch. Controls are resolved through the host’s public module-target contract, never by inspecting foreign popup markup. Tutorial completion and credentials remain unchanged by registration.
+A successful command returns provider voice choices. It does not change the saved default voice. To rotate a key, replace it in Settings and save; leaving an existing concealed key unchanged retains it.
 
 ## Expected Results
 

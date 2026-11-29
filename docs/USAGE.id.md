@@ -8,19 +8,19 @@ Administrator memerlukan kunci API ElevenLabs, suara yang tersedia, dan akses ja
 
 ## Contoh
 
-Buka Settings modul sebagai administrator, masukkan kunci dan pilih suara. Buat serta putar audio uji, lalu simpan konfigurasi secara tegas dan aktifkan modul untuk konsumen.
+1. Buka pengaturan ElevenLabs di Administration → Modules. Konfigurasi tetap tersedia saat modul nonaktif.
+2. Masukkan kunci API ElevenLabs. Cari suara dan pilih suara bawaan, atau masukkan ID suara yang diketahui jika pencarian tidak tersedia.
+3. Masukkan frasa uji singkat dan buat audio. Putar pratinjau untuk memeriksa pelafalan dan suara. Pencarian serta pratinjau memakai nilai formulir saat ini tanpa menyimpannya.
+4. Simpan kunci dan suara bawaan, lalu aktifkan modul. Frasa uji tidak disimpan sebagai konfigurasi.
+5. Minta pelafalan dari fitur Cognis yang mendukungnya. Suara bawaan tersimpan membuat sintesis siap; fitur tersebut tetap menentukan konten yang boleh memakai ucapan buatan.
 
-### Penggunaan
+Daftar suara dapat dibaca dengan pengaturan administrator yang tersimpan:
 
-```js
-const speech = ctx.getCapability("elevenlabs-tts:synthesis");
-const audio = await speech.synthesize(
-    { text: phrase, language, voiceId },
-    signal,
-);
+```sh
+cognisctl modules:elevenlabs-tts:voices
 ```
 
-Panduan administrator dimulai pada halaman detail ElevenLabs. Mengklik Pengaturan membuka cabang kunci API, suara bawaan, penemuan suara, frasa uji, pembuatan audio, dan pemutaran opsional. Berikutnya tanpa membuka Pengaturan melewati cabang. Kontrol diperoleh dari kontrak target modul publik host tanpa memeriksa markup popup milik komponen lain. Registrasi tidak mengubah penyelesaian tutorial atau kredensial.
+Perintah yang berhasil mengembalikan pilihan suara penyedia tanpa mengubah suara bawaan. Untuk mengganti kunci, ubah nilainya di pengaturan lalu simpan; kunci tersembunyi yang tidak diubah tetap dipertahankan.
 
 ## Hasil yang Diharapkan
 

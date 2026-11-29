@@ -4,7 +4,10 @@ Erzeugen Sie mit einem eingerichteten ElevenLabs-Konto Sprachausgabe für berech
 
 ## Möglichkeiten
 
-Administratoren können Stimmen suchen, eine Standardstimme wählen und vor dem Speichern einen Testsatz anhören. Unterstützte Funktionen können nach der Einrichtung Sprache anfordern.
+- Verfügbare Stimmen suchen oder eine bekannte Stimmen-ID eingeben.
+- Mit aktuellen Einstellungen vor dem Speichern Sprache erzeugen und abspielen.
+- Eine Standardstimme für Cognis-Funktionen mit erzeugter Aussprache speichern.
+- Den Standard später ändern, ohne Stimmen vorhandener hochgeladener oder gebündelter Aufnahmen zu verändern.
 
 ## Vor dem Start
 

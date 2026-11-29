@@ -4,7 +4,10 @@ Hasilkan audio ucapan dengan akun ElevenLabs yang dikonfigurasi untuk fitur Cogn
 
 ## Yang Dapat Anda Lakukan
 
-Administrator dapat menemukan suara, memilih suara bawaan, dan mendengar frasa uji sebelum menyimpan pengaturan. Konsumen yang didukung dapat meminta ucapan setelah konfigurasi.
+- Cari suara yang tersedia atau masukkan ID suara yang diketahui.
+- Uji dan putar ucapan dengan pengaturan saat ini sebelum menyimpan.
+- Simpan suara bawaan untuk fitur Cognis yang mendukung pelafalan buatan.
+- Ubah suara bawaan tanpa mengubah rekaman unggahan atau rekaman bawaan yang ada.
 
 ## Sebelum Memulai
 
