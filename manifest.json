@@ -2,7 +2,7 @@
     "id": "elevenlabs-tts",
     "uuid": "2b71bcdf-e29c-408b-8d12-ead6e377c82e",
     "name": "module.elevenlabs.tts.name",
-    "version": "2.1.15",
+    "version": "2.1.16",
     "class": "extension",
     "coreApiVersion": "v1",
     "capabilities": ["elevenlabs-tts:synthesis"],
@@ -65,7 +65,7 @@
     "files": [
         {
             "path": ".github/copilot-instructions.md",
-            "sha256": "05a727f486bde98d4c32674ea956c4ed4ba359533dd9e13b01d65c7c9716b500"
+            "sha256": "404e2be95be68c7a8844db70826385c561ff4cd225ac1fcd25fcd81e46396ce6"
         },
         {
             "path": ".github/documentation/README.de.md",
@@ -293,11 +293,11 @@
         },
         {
             "path": "package-lock.json",
-            "sha256": "92e6ac07b35b0345faf61b05634d31e4cf6670d07b60360419075a33e742edb6"
+            "sha256": "8ed7d5bc88916e4bd56d37c362dab89a9d13eabde4307d8bcd441ffdfa35b58c"
         },
         {
             "path": "package.json",
-            "sha256": "eca06e419fdde96ca15be537c42e76dc3707af88764028e499fbb36082673954"
+            "sha256": "c5c9ea88681c7a3842aa81faec085f3b93433bbc1f85806b4f96bfa769f65eea"
         },
         {
             "path": "routes.json",
@@ -341,7 +341,7 @@
         },
         {
             "path": "tooling/reuse/ambiguous-names.js",
-            "sha256": "a1b37d839e684e5dd73076e80a8338c5b820cb6a3bac2ffa9a3bdc8a13368e89"
+            "sha256": "0212e2223a8d28f31c2406ea48b09bbfa4ca3719d17eab3606a7cc38f5685e1e"
         },
         {
             "path": "tooling/reuse/source-files.js",
@@ -373,11 +373,11 @@
         },
         {
             "path": "ui/tests/ambiguous-names.test.js",
-            "sha256": "82aefaaefafa5916288c7ad02d60be1de85c0b371f7cf3fcf19a8c8271f92924"
+            "sha256": "a6960eb16b9ad57d5697bb852ff2827f9cc2e5c025d82be1549791ae07604e48"
         },
         {
             "path": "ui/tests/fixtures/naming-cases.json",
-            "sha256": "262bd84ff7483a61a4cba4162e2567d68466fff68ee6b3b1cae263a0cc332289"
+            "sha256": "296260f50d95cd2e0afae881f24099882564a647be84859ac66225c671dc7d32"
         },
         {
             "path": "ui/tests/tutorials.test.js",
